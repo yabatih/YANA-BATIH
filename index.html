@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Головна - Світ моїх пригод</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background-color: #2c3e50; color: white; text-align: center; }
+        header { padding: 30px; }
+        
+        /* Навігація */
+        nav { background-color: #34495e; padding: 20px; border-bottom: 3px solid #e67e22; }
+        nav ul { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; gap: 40px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; font-size: 20px; }
+        nav a:hover { color: #f39c12; }
+
+        /* Контейнер для карток */
+        .container { display: flex; justify-content: center; gap: 20px; padding: 50px; background-color: #f4f7f6; flex-wrap: wrap; }
+        
+        .box { 
+            background: white; 
+            border: 2px solid #2c3e50; 
+            border-radius: 15px; 
+            padding: 20px; 
+            width: 300px; 
+            color: #333; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Стиль для твоїх фото */
+        .box img { 
+            width: 100%; 
+            height: 180px; 
+            object-fit: cover; 
+            border-radius: 10px; 
+            margin-bottom: 15px;
+            background-color: #ddd; /* Сірий колір, поки немає фото */
+        }
+
+        .box h2 { color: #e67e22; margin: 10px 0; }
+        footer { padding: 20px; background-color: #2c3e50; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Світ моїх пригод</h1>
+        <p>Місця, які надихають на нові звершення</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="about.html">Про нас</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="box">
+            <img src="https://images.pexels.com/photos/31429747/pexels-photo-31429747.jpeg" alt="Карпати">
+            <h2>Карпати</h2>
+            <p>Величні гори, чисте повітря та неймовірні краєвиди з Говерли.</p>
+        </div>
+
+        <div class="box">
+            <img src="https://images.pexels.com/photos/33516976/pexels-photo-33516976.jpeg" alt="Одеса">
+            <h2>Одеса</h2>
+            <p>Чорне море, галасливий Привоз та вечірні прогулянки.</p>
+        </div>
+
+        <div class="box">
+            <img src="https://images.pexels.com/photos/22396231/pexels-photo-22396231.jpeg" alt="Кам'янець">
+            <h2>Кам'янець</h2>
+            <p>Стара фортеця, яка зберігає таємниці історії та лицарських турнірів.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Ліцей "Львівський" | Створено ученицею 10-Б класу: Батіг Яна | 2026</p>
+    </footer>
+
+</body>
+</html>

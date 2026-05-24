@@ -1,0 +1,104 @@
+ body {
+    /* Градієнтний фон для всієї сторінки */
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form {
+    width: 100%;
+    max-width: 450px;
+    /* Напівпрозорий фон форми */
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border-radius: 20px;
+    /* Ефект розмиття фону та неонове свічення */
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+    text-align: center;
+    color: #00d2ff; /* Яскравий блакитний */
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #e0e0e0;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+    color: #fff; /* Білий колір тексту в полях */
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Колір рамки при натисканні на поле */
+input:focus, select:focus {
+    border-color: #00d2ff;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.checkbox-group {
+    margin-bottom: 25px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    color: #bbb;
+    cursor: pointer;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-right: 12px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    /* Фіолетово-синій градієнт для кнопки */
+    background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 210, 255, 0.3);
+    transition: 0.4s;
+}
+
+/* Ефект при наведенні на кнопку */
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 210, 255, 0.5);
+    filter: brightness(1.1);
+}
